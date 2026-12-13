@@ -16,7 +16,7 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 
 | Logiciel | À quoi il sert | Version | Mise à jour |
 |---|---|---|---|
-| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.12.0 | 25/11/2026 |
+| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.12.1 | 13/12/2026 |
 | **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.6.0 | 24/11/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.5.0 | 24/11/2026 |
 | **OneStream** | ChebakiaBot dans le chat Twitch : commandes, rappels et heures de prière à la minute. | 1.1.0 | 24/11/2026 |
@@ -24,24 +24,10 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 
 ## Nouveautés
 
-### OneClip 0.12.0
+### OneClip 0.12.1
 
-- Vitesse : ralenti, accéléré (de 5 à 1600 %), marche arrière, rampes de vitesse et arrêt sur image, avec le son qui suit.
-- Nouveau moteur d’image sur la carte graphique : les effets sont identiques dans l’aperçu et dans la vidéo exportée.
-- 55 effets vidéo : glow, grain de film, light leaks, lens flare, bandes cinéma, glitch, VHS, RGB split, flous de mouvement, tilt shift, netteté, duotone, Technicolor, miroir, kaléidoscope…
-- Particules et matières par-dessus l’image : neige, pluie, étincelles, fumée, feu.
-- 30 transitions : zoom, whip pan, rotation, retournement 3D, cercle, losange, horloge, glitch, pixelisation, brûlure de film, luma wipe…
-- Étalonnage complet : exposition, hautes lumières, ombres, température, vibrance, roues lift/gamma/gain, courbes, et 9 looks prêts (Teal & Orange, Ciné chaud…).
-- Import de LUT .cube et bouton « avant / après » sur le moniteur pour comparer l’image avec et sans effets.
-- Fond vert (ou bleu) avec anti-débordement, luma key et 17 modes de fusion (écran, produit, incrustation…).
-- Perspective 3D : incliner une image en 3D, animable avec des images clés.
-- 18 effets audio entendus dès l’aperçu : égaliseur, compresseur, limiteur, réduction du bruit, noise gate, de-esser, de-hummer, reverb, écho, chorus, voix de téléphone…
-- Ducking : la musique baisse toute seule pendant la voix, puis remonte.
-- 9 nouvelles animations toutes prêtes (push in, rebond, speed zoom, incrustation dans un coin…) et 4 courbes avancées (rebond, élastique…).
-- Mes préréglages : enregistre une pile d’effets et réapplique-la en un clic sur d’autres plans.
-- Export de plusieurs formats d’un coup (YouTube, Shorts, archive…) dans un dossier, et historique des exports.
-- Modèles YouTube : intro de chaîne, abonne-toi, like, écran de fin.
-- Pour les curieux : un effet GLSL personnalisé, à écrire soi-même.
+- Corrigé : les vidéos exportées ne se lisaient pas sous Windows. Le son et l’image utilisent maintenant les mêmes encodeurs sur tous les PC, ceux qui sont vérifiés.
+- À la fin de chaque export, OneClip relit vraiment le fichier (première et dernière image, et le son) et prévient s’il y a un problème.
 
 ### OneFile 1.6.0
 
