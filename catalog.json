@@ -39,16 +39,16 @@
     {
       "id": "hub",
       "name": "OneCloud",
-      "version": "1.8.0",
-      "date": "2026-12-14T11:09:58.370Z",
+      "version": "1.8.1",
+      "date": "2026-12-14T16:21:27.691Z",
       "notes": [
-        "Nouveau logiciel : OneCleaner. Il te montre où part la place sur ton PC et range les fichiers en double, sans rien perdre."
+        "Les boutons réduire, agrandir et fermer de la fenêtre sont de nouveau bien visibles : leur couleur s'adapte au décor de chaque logiciel."
       ],
       "packages": {
         "hub": {
-          "url": "applications/onecloud/1.8.0/hub-1.8.0.onecloud",
-          "size": 582371,
-          "sha256": "013ec3326b666ff476f0e547902a249688e9eaadb80c8a630862ea0dd2c42902"
+          "url": "applications/onecloud/1.8.1/hub-1.8.1.onecloud",
+          "size": 582754,
+          "sha256": "00504b9e6397e70c2ca145b03133f7405aa8766405d8397bff91f03df753edd9"
         }
       }
     },
@@ -193,5 +193,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T16:18:02.476Z"
+  "updatedAt": "2026-12-14T16:21:27.691Z"
 }

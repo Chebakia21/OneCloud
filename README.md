@@ -21,7 +21,7 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.5.1 | 14/12/2026 |
 | **OneStream** | ChebakiaBot dans le chat Twitch : commandes, rappels et heures de prière à la minute. | 1.1.1 | 14/12/2026 |
 | **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.1 | 14/12/2026 |
-| **OneCloud** | Installe et met à jour les logiciels One. | 1.8.0 | 14/12/2026 |
+| **OneCloud** | Installe et met à jour les logiciels One. | 1.8.1 | 14/12/2026 |
 
 ## Nouveautés
 
@@ -46,9 +46,9 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 
 - Les boutons de la fenêtre (réduire, agrandir, fermer) n'ont plus de fond : ils se fondent dans la barre du haut.
 
-### OneCloud 1.8.0
+### OneCloud 1.8.1
 
-- Nouveau logiciel : OneCleaner. Il te montre où part la place sur ton PC et range les fichiers en double, sans rien perdre.
+- Les boutons réduire, agrandir et fermer de la fenêtre sont de nouveau bien visibles : leur couleur s'adapte au décor de chaque logiciel.
 
 ## Comment ce dépôt est rangé
 
