@@ -165,20 +165,20 @@
     {
       "id": "onecleaner",
       "name": "OneCleaner",
-      "tagline": "Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows).",
-      "version": "1.0.0",
-      "date": "2026-12-14T11:09:58.370Z",
+      "tagline": "Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble).",
+      "version": "1.1.0",
+      "date": "2026-12-14T16:13:04.827Z",
       "notes": [
-        "Première version de OneCleaner : choisis un dossier ou un disque, et vois en un coup d'œil où part la place, dossier par dossier.",
-        "OneCleaner trouve les fichiers en double (même contenu, pas seulement même nom) et te dit combien de place tu peux récupérer.",
-        "Tu choisis quelle copie garder, tu vois exactement ce qui va se passer, puis les copies en trop partent dans la corbeille de Windows : rien n'est effacé pour de bon.",
-        "Les dossiers de Windows et des programmes sont protégés, et chaque action est notée dans le journal."
+        "Tu peux maintenant supprimer un fichier ou un dossier directement depuis OneCleaner : un bouton corbeille (ou la touche Suppr) à côté de chaque ligne, avec une confirmation. Plus besoin d'aller à l'emplacement du fichier.",
+        "Nouveau : le téléphone Android branché par câble USB (bêta). Même chose que sur PC : où part la place, doublons, suppression directe.",
+        "Sur le téléphone, les fichiers retirés vont dans un dossier « OneCleaner-Corbeille » : tu peux les remettre à leur place depuis le journal, ou vider ce dossier quand tu es sûr.",
+        "Les dossiers d'un seul niveau (sans sous-dossier) peuvent maintenant être dépliés pour voir leurs fichiers."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onecleaner/1.0.0/onecleaner-1.0.0-patch.onecloud",
-          "size": 292211,
-          "sha256": "939c965320eae445175cc598d594ce841e4ee11396f9e592bef9a4b16e6a7fcc",
+          "url": "applications/onecleaner/1.1.0/onecleaner-1.1.0-patch.onecloud",
+          "size": 4464874,
+          "sha256": "5d5ee41e8ba131ecab4b2ca1ba4ebb59b0dcba8f549a93dcc917e5af2a116700",
           "runtimeHash": "209f155f4c36548923e6bb12be7aa8434fe7ab66ca2fe6d640bc2b54d79cce4a"
         },
         "full": {
@@ -200,5 +200,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T11:09:58.370Z"
+  "updatedAt": "2026-12-14T16:13:04.827Z"
 }

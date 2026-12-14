@@ -20,7 +20,7 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 | **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.6.0 | 24/11/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.5.0 | 24/11/2026 |
 | **OneStream** | ChebakiaBot dans le chat Twitch : commandes, rappels et heures de prière à la minute. | 1.1.0 | 24/11/2026 |
-| **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows). | 1.0.0 | 14/12/2026 |
+| **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.0 | 14/12/2026 |
 | **OneCloud** | Installe et met à jour les logiciels One. | 1.8.0 | 14/12/2026 |
 
 ## Nouveautés
@@ -46,12 +46,12 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 - Nouvelle interface : fond anthracite, barre latérale à icônes (Accueil, Commandes, Prières, Rappels), page arrondie et cartes en verre.
 - Changer de page est plus doux : la page apparaît en fondu, sans à-coup.
 
-### OneCleaner 1.0.0
+### OneCleaner 1.1.0
 
-- Première version de OneCleaner : choisis un dossier ou un disque, et vois en un coup d'œil où part la place, dossier par dossier.
-- OneCleaner trouve les fichiers en double (même contenu, pas seulement même nom) et te dit combien de place tu peux récupérer.
-- Tu choisis quelle copie garder, tu vois exactement ce qui va se passer, puis les copies en trop partent dans la corbeille de Windows : rien n'est effacé pour de bon.
-- Les dossiers de Windows et des programmes sont protégés, et chaque action est notée dans le journal.
+- Tu peux maintenant supprimer un fichier ou un dossier directement depuis OneCleaner : un bouton corbeille (ou la touche Suppr) à côté de chaque ligne, avec une confirmation. Plus besoin d'aller à l'emplacement du fichier.
+- Nouveau : le téléphone Android branché par câble USB (bêta). Même chose que sur PC : où part la place, doublons, suppression directe.
+- Sur le téléphone, les fichiers retirés vont dans un dossier « OneCleaner-Corbeille » : tu peux les remettre à leur place depuis le journal, ou vider ce dossier quand tu es sûr.
+- Les dossiers d'un seul niveau (sans sous-dossier) peuvent maintenant être dépliés pour voir leurs fichiers.
 
 ### OneCloud 1.8.0
 
