@@ -39,16 +39,17 @@
     {
       "id": "hub",
       "name": "OneCloud",
-      "version": "1.8.1",
-      "date": "2026-12-14T16:21:27.691Z",
+      "version": "1.8.2",
+      "date": "2026-12-14T16:27:12.376Z",
       "notes": [
-        "Les boutons réduire, agrandir et fermer de la fenêtre sont de nouveau bien visibles : leur couleur s'adapte au décor de chaque logiciel."
+        "Les boutons réduire, agrandir et fermer de la fenêtre sont maintenant plus discrets : au survol, un petit fond arrondi léger apparaît (rouge pour fermer) au lieu d'un grand rectangle gris.",
+        "Ces boutons sont de nouveau bien visibles : leur couleur s'adapte au décor de chaque logiciel."
       ],
       "packages": {
         "hub": {
-          "url": "applications/onecloud/1.8.1/hub-1.8.1.onecloud",
-          "size": 582754,
-          "sha256": "00504b9e6397e70c2ca145b03133f7405aa8766405d8397bff91f03df753edd9"
+          "url": "applications/onecloud/1.8.2/hub-1.8.2.onecloud",
+          "size": 582313,
+          "sha256": "14d898411b1c8ecf7ee75ea23cf3e704b02b3d98a4613549a8470763713b310a"
         }
       }
     },
@@ -56,16 +57,16 @@
       "id": "onefile",
       "name": "OneFile",
       "tagline": "Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local.",
-      "version": "1.6.1",
-      "date": "2026-12-14T16:18:02.476Z",
+      "version": "1.6.2",
+      "date": "2026-12-14T16:27:12.376Z",
       "notes": [
-        "Les boutons de la fenêtre (réduire, agrandir, fermer) n'ont plus de fond : ils se fondent dans la barre du haut."
+        "Les boutons réduire, agrandir et fermer de la fenêtre sont plus discrets : au survol, un petit fond arrondi léger apparaît (rouge pour fermer) au lieu d'un grand rectangle gris."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onefile/1.6.1/onefile-1.6.1-patch.onecloud",
-          "size": 32267682,
-          "sha256": "b878101349174006e363ded71bbdc2185f1d514caf9efe877f7f4057737bd9dd",
+          "url": "applications/onefile/1.6.2/onefile-1.6.2-patch.onecloud",
+          "size": 32271149,
+          "sha256": "8453e7bb74eddc4550f2eb7dddae7720d70b3f9584e1a0da3f2d4f11cf2533fc",
           "runtimeHash": "c47e9f4b21a4ce65c901ed1bafbce9da7db6bdfdb6911ca1798be53e358470ec"
         },
         "full": {
@@ -94,16 +95,16 @@
       "id": "onemirror",
       "name": "OneMirror",
       "tagline": "L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS.",
-      "version": "1.5.1",
-      "date": "2026-12-14T16:18:02.476Z",
+      "version": "1.5.2",
+      "date": "2026-12-14T16:27:12.376Z",
       "notes": [
-        "Les boutons de la fenêtre (réduire, agrandir, fermer) n'ont plus de fond : ils se fondent dans la barre du haut."
+        "Les boutons réduire, agrandir et fermer de la fenêtre sont plus discrets : au survol, un petit fond arrondi léger apparaît (rouge pour fermer) au lieu d'un grand rectangle gris."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onemirror/1.5.1/onemirror-1.5.1-patch.onecloud",
-          "size": 822918,
-          "sha256": "ac4ba0fa83e6c7a556f2d56a65a84e14cddc192dcc82591c0cf14552c35f557f",
+          "url": "applications/onemirror/1.5.2/onemirror-1.5.2-patch.onecloud",
+          "size": 824241,
+          "sha256": "ab74e6491c2667102416f6242990e730c3b1f9a146b5b044bb038b073f016de3",
           "runtimeHash": "9bc2d5f841d84084df8a2608a56c89ea67562a3715fe2580f96c114da2c76e57"
         },
         "full": {
@@ -128,16 +129,16 @@
       "id": "onestream",
       "name": "OneStream",
       "tagline": "ChebakiaBot dans le chat Twitch : commandes, rappels et heures de prière à la minute.",
-      "version": "1.1.1",
-      "date": "2026-12-14T16:18:02.476Z",
+      "version": "1.1.2",
+      "date": "2026-12-14T16:27:12.376Z",
       "notes": [
-        "Les boutons de la fenêtre (réduire, agrandir, fermer) n'ont plus de fond : ils se fondent dans la barre du haut."
+        "Les boutons réduire, agrandir et fermer de la fenêtre sont plus discrets : au survol, un petit fond arrondi léger apparaît (rouge pour fermer) au lieu d'un grand rectangle gris."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onestream/1.1.1/onestream-1.1.1-patch.onecloud",
-          "size": 304540,
-          "sha256": "c39a49a94db830f943f6b28970302199fe4e08e0f4666848a62ecd622cfd1964",
+          "url": "applications/onestream/1.1.2/onestream-1.1.2-patch.onecloud",
+          "size": 305229,
+          "sha256": "ee3c277f39e60051c91810e57afba25d382756868c1382916942379fa9389d8e",
           "runtimeHash": "4ce7f02bd56817a12cfb93d59a650d9ff15d48beeebac831a9c0e4cf86695e05"
         },
         "full": {
@@ -162,16 +163,16 @@
       "id": "onecleaner",
       "name": "OneCleaner",
       "tagline": "Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble).",
-      "version": "1.1.1",
-      "date": "2026-12-14T16:18:02.476Z",
+      "version": "1.1.2",
+      "date": "2026-12-14T16:27:12.376Z",
       "notes": [
-        "Les boutons de la fenêtre (réduire, agrandir, fermer) n'ont plus de fond : ils se fondent dans la barre du haut."
+        "Les boutons réduire, agrandir et fermer de la fenêtre sont plus discrets : au survol, un petit fond arrondi léger apparaît (rouge pour fermer) au lieu d'un grand rectangle gris."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onecleaner/1.1.1/onecleaner-1.1.1-patch.onecloud",
-          "size": 4464572,
-          "sha256": "9392e26974d85448dfdbfedfcebf479fc3486dcc2ef8c3605faced732f7922ae",
+          "url": "applications/onecleaner/1.1.2/onecleaner-1.1.2-patch.onecloud",
+          "size": 4465758,
+          "sha256": "2b52cd2a10e28565354aea68135bdcbe1ba0d46ec8cb0a9b61d12e17b633e943",
           "runtimeHash": "209f155f4c36548923e6bb12be7aa8434fe7ab66ca2fe6d640bc2b54d79cce4a"
         },
         "full": {
@@ -193,5 +194,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T16:21:27.691Z"
+  "updatedAt": "2026-12-14T16:27:12.376Z"
 }
