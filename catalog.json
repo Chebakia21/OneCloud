@@ -39,17 +39,16 @@
     {
       "id": "hub",
       "name": "OneCloud",
-      "version": "1.7.2",
-      "date": "2026-11-23T16:13:25.417Z",
+      "version": "1.8.0",
+      "date": "2026-12-14T11:09:58.370Z",
       "notes": [
-        "Correction : la fenêtre de OneCloud se déplace de nouveau à la souris, en l'attrapant par la barre du haut ou par la barre latérale.",
-        "Un double-clic sur la barre du haut agrandit la fenêtre ou la remet à sa taille."
+        "Nouveau logiciel : OneCleaner. Il te montre où part la place sur ton PC et range les fichiers en double, sans rien perdre."
       ],
       "packages": {
         "hub": {
-          "url": "applications/onecloud/1.7.2/hub-1.7.2.onecloud",
-          "size": 575138,
-          "sha256": "0c22bd80c7d2395075a723bc6941decde075c886c4f1bd0f33f535d8d8d6fcfc"
+          "url": "applications/onecloud/1.8.0/hub-1.8.0.onecloud",
+          "size": 582371,
+          "sha256": "013ec3326b666ff476f0e547902a249688e9eaadb80c8a630862ea0dd2c42902"
         }
       }
     },
@@ -162,7 +161,44 @@
           ]
         }
       }
+    },
+    {
+      "id": "onecleaner",
+      "name": "OneCleaner",
+      "tagline": "Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows).",
+      "version": "1.0.0",
+      "date": "2026-12-14T11:09:58.370Z",
+      "notes": [
+        "Première version de OneCleaner : choisis un dossier ou un disque, et vois en un coup d'œil où part la place, dossier par dossier.",
+        "OneCleaner trouve les fichiers en double (même contenu, pas seulement même nom) et te dit combien de place tu peux récupérer.",
+        "Tu choisis quelle copie garder, tu vois exactement ce qui va se passer, puis les copies en trop partent dans la corbeille de Windows : rien n'est effacé pour de bon.",
+        "Les dossiers de Windows et des programmes sont protégés, et chaque action est notée dans le journal."
+      ],
+      "packages": {
+        "patch": {
+          "url": "applications/onecleaner/1.0.0/onecleaner-1.0.0-patch.onecloud",
+          "size": 292211,
+          "sha256": "939c965320eae445175cc598d594ce841e4ee11396f9e592bef9a4b16e6a7fcc",
+          "runtimeHash": "209f155f4c36548923e6bb12be7aa8434fe7ab66ca2fe6d640bc2b54d79cce4a"
+        },
+        "full": {
+          "version": "1.0.0",
+          "runtimeHash": "209f155f4c36548923e6bb12be7aa8434fe7ab66ca2fe6d640bc2b54d79cce4a",
+          "size": 145937177,
+          "sha256": "84c587145aa1ae3f9fc3a3e2e4f844925d668d7154ef6715aca179975a80d6ae",
+          "parts": [
+            {
+              "url": "applications/onecleaner/base/onecleaner-1.0.0-full.onecloud.part01",
+              "size": 94371840
+            },
+            {
+              "url": "applications/onecleaner/base/onecleaner-1.0.0-full.onecloud.part02",
+              "size": 51565337
+            }
+          ]
+        }
+      }
     }
   ],
-  "updatedAt": "2026-12-13T14:26:28.271Z"
+  "updatedAt": "2026-12-14T11:09:58.370Z"
 }
