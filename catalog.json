@@ -5,18 +5,19 @@
       "id": "cadreur",
       "name": "OneClip",
       "tagline": "Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export.",
-      "version": "0.12.2",
-      "date": "2026-12-16T12:42:43.831Z",
+      "version": "0.12.3",
+      "date": "2026-12-16T13:15:03.947Z",
       "notes": [
-        "Correction : en supprimant plusieurs plans d’un coup avec « supprimer et refermer le trou », la suite ne recule plus trop loin (elle ne passe plus avant le début de la timeline).",
-        "Correction : lancer OneClip une deuxième fois n’ouvre plus de fenêtre en trop : la première reprend la main.",
-        "Correction : une adresse interne mal formée ne provoque plus d’erreur."
+        "Nouveau : des touches pour choisir l’outil du montage sans la souris : V = Sélection, C = Lame (couper), H = Main, Z = Zoom, R = Vitesse, T = Texte.",
+        "Main : on fait glisser la timeline avec la souris. Zoom : un clic zoome, Maj + clic dézoome.",
+        "Vitesse : on tire le bord d’un plan pour l’accélérer ou le ralentir, l’image et le son suivent. Texte : un clic sur la timeline pose un titre à cet endroit.",
+        "Les touches ne font rien quand on est en train d’écrire dans une case. Déjà là : Suppr pour supprimer, Maj + Suppr pour supprimer et refermer le trou, Ctrl + K pour couper à la tête de lecture."
       ],
       "packages": {
         "patch": {
-          "url": "applications/oneclip/0.12.2/oneclip-0.12.2-patch.onecloud",
-          "size": 17742247,
-          "sha256": "dca4175093b730417acd3aa85246837c5e02489d5164d03554c649c6bc4b9977",
+          "url": "applications/oneclip/0.12.3/oneclip-0.12.3-patch.onecloud",
+          "size": 17741516,
+          "sha256": "aba7cb5bb3331e959ec64093257ad16023a25abd1ea7eaaac22ebe8d48d36520",
           "runtimeHash": "883f08309bf436fb442d1903452a69c03747ed77c5f502e88667d9aa1b706556"
         },
         "full": {
@@ -164,5 +165,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T13:13:17.459Z"
+  "updatedAt": "2026-12-16T13:15:03.947Z"
 }

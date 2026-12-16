@@ -1,6 +1,6 @@
 # OneCloud
 
-**Un seul programme à installer : OneCloud.** Il installe OneClip, OneFile, OneMirror et OneCleaner, les ouvre, et les tient à jour tout seul.
+**Un seul programme à installer : OneCloud.** Il installe OneClip, OneFile, OneMirror, OneStream et OneCleaner, les ouvre, et les tient à jour tout seul.
 
 ## ⬇️ [Télécharger OneCloud](https://raw.githubusercontent.com/Chebakia21/OneCloud/main/installer/OneCloud-Setup.exe)
 
@@ -16,7 +16,7 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 
 | Logiciel | À quoi il sert | Version | Mise à jour |
 |---|---|---|---|
-| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.12.2 | 16/12/2026 |
+| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.12.3 | 16/12/2026 |
 | **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.6.4 | 16/12/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.5.4 | 16/12/2026 |
 | **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.4 | 16/12/2026 |
@@ -24,11 +24,12 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 
 ## Nouveautés
 
-### OneClip 0.12.2
+### OneClip 0.12.3
 
-- Correction : en supprimant plusieurs plans d’un coup avec « supprimer et refermer le trou », la suite ne recule plus trop loin (elle ne passe plus avant le début de la timeline).
-- Correction : lancer OneClip une deuxième fois n’ouvre plus de fenêtre en trop : la première reprend la main.
-- Correction : une adresse interne mal formée ne provoque plus d’erreur.
+- Nouveau : des touches pour choisir l’outil du montage sans la souris : V = Sélection, C = Lame (couper), H = Main, Z = Zoom, R = Vitesse, T = Texte.
+- Main : on fait glisser la timeline avec la souris. Zoom : un clic zoome, Maj + clic dézoome.
+- Vitesse : on tire le bord d’un plan pour l’accélérer ou le ralentir, l’image et le son suivent. Texte : un clic sur la timeline pose un titre à cet endroit.
+- Les touches ne font rien quand on est en train d’écrire dans une case. Déjà là : Suppr pour supprimer, Maj + Suppr pour supprimer et refermer le trou, Ctrl + K pour couper à la tête de lecture.
 
 ### OneFile 1.6.4
 
@@ -61,6 +62,7 @@ Pas besoin de télécharger quoi que ce soit ici à la main : OneCloud s'en occu
 | `applications/oneclip` | Les fichiers de OneClip. |
 | `applications/onefile` | Les fichiers de OneFile. |
 | `applications/onemirror` | Les fichiers de OneMirror. |
+| `applications/onestream` | Les fichiers de OneStream. |
 | `applications/onecleaner` | Les fichiers de OneCleaner. |
 | `applications/onecloud` | Les mises à jour de OneCloud lui-même. |
 
