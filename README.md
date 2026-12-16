@@ -1,6 +1,6 @@
 # OneCloud
 
-**Un seul programme à installer : OneCloud.** Il installe OneClip, OneFile, OneMirror, OneStream et OneCleaner, les ouvre, et les tient à jour tout seul.
+**Un seul programme à installer : OneCloud.** Il installe OneClip, OneFile, OneMirror et OneCleaner, les ouvre, et les tient à jour tout seul.
 
 ## ⬇️ [Télécharger OneCloud](https://raw.githubusercontent.com/Chebakia21/OneCloud/main/installer/OneCloud-Setup.exe)
 
@@ -16,26 +16,25 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 
 | Logiciel | À quoi il sert | Version | Mise à jour |
 |---|---|---|---|
-| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.12.3 | 16/12/2026 |
-| **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.6.4 | 16/12/2026 |
+| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.13.0 | 16/12/2026 |
+| **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.7.0 | 16/12/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.5.4 | 16/12/2026 |
 | **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.4 | 16/12/2026 |
 | **OneCloud** | Installe et met à jour les logiciels One. | 1.8.5 | 16/12/2026 |
 
 ## Nouveautés
 
-### OneClip 0.12.3
+### OneClip 0.13.0
 
-- Nouveau : des touches pour choisir l’outil du montage sans la souris : V = Sélection, C = Lame (couper), H = Main, Z = Zoom, R = Vitesse, T = Texte.
-- Main : on fait glisser la timeline avec la souris. Zoom : un clic zoome, Maj + clic dézoome.
-- Vitesse : on tire le bord d’un plan pour l’accélérer ou le ralentir, l’image et le son suivent. Texte : un clic sur la timeline pose un titre à cet endroit.
-- Les touches ne font rien quand on est en train d’écrire dans une case. Déjà là : Suppr pour supprimer, Maj + Suppr pour supprimer et refermer le trou, Ctrl + K pour couper à la tête de lecture.
+- Nouveau : « Supprimer les silences » (Audio > Nettoyer la voix) : le montage coupe tout seul les blancs de la voix, avec réglage du seuil, de la durée minimale et de la marge. Un seul « Annuler » remet tout.
+- Les plans avec une vitesse changée, une marche arrière ou un arrêt sur image ne sont pas coupés : le message l’indique.
 
-### OneFile 1.6.4
+### OneFile 1.7.0
 
-- Correction : les noms de fichiers réservés par Windows (par exemple « aux.v2 » ou « nul.txt ») sont maintenant corrigés avant l’enregistrement.
-- Correction : un nom très long ne peut plus se terminer par un point, que Windows refuse.
-- Un problème inattendu sur un fichier ne bloque plus tout le lot : les autres fichiers continuent d’être convertis.
+- Nouveau : découper une vidéo en parties de 10 Mo, 25 Mo… (par exemple pour Discord), sans perdre en qualité.
+- Nouveau : extraire toutes les images d’un PDF en une fois.
+- Nouveau : recadrer une image en 1:1, 9:16, 16:9, 4:5, 3:2 ou 2:3, en gardant le centre, le haut ou la zone la plus intéressante.
+- Nouveau : « Nettoyer la voix » sur un son — moins de bruit de fond et un volume plus agréable.
 
 ### OneMirror 1.5.4
 
@@ -62,7 +61,6 @@ Pas besoin de télécharger quoi que ce soit ici à la main : OneCloud s'en occu
 | `applications/oneclip` | Les fichiers de OneClip. |
 | `applications/onefile` | Les fichiers de OneFile. |
 | `applications/onemirror` | Les fichiers de OneMirror. |
-| `applications/onestream` | Les fichiers de OneStream. |
 | `applications/onecleaner` | Les fichiers de OneCleaner. |
 | `applications/onecloud` | Les mises à jour de OneCloud lui-même. |
 
