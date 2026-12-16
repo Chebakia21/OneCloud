@@ -5,17 +5,18 @@
       "id": "cadreur",
       "name": "OneClip",
       "tagline": "Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export.",
-      "version": "0.12.1",
-      "date": "2026-12-13T14:26:28.271Z",
+      "version": "0.12.2",
+      "date": "2026-12-16T12:42:43.831Z",
       "notes": [
-        "Corrigé : les vidéos exportées ne se lisaient pas sous Windows. Le son et l’image utilisent maintenant les mêmes encodeurs sur tous les PC, ceux qui sont vérifiés.",
-        "À la fin de chaque export, OneClip relit vraiment le fichier (première et dernière image, et le son) et prévient s’il y a un problème."
+        "Correction : en supprimant plusieurs plans d’un coup avec « supprimer et refermer le trou », la suite ne recule plus trop loin (elle ne passe plus avant le début de la timeline).",
+        "Correction : lancer OneClip une deuxième fois n’ouvre plus de fenêtre en trop : la première reprend la main.",
+        "Correction : une adresse interne mal formée ne provoque plus d’erreur."
       ],
       "packages": {
         "patch": {
-          "url": "applications/oneclip/0.12.1/oneclip-0.12.1-patch.onecloud",
-          "size": 17741960,
-          "sha256": "1e8f4f5159e390ea9a23e5b9c1015ecdc2d9e4fee2eba10935d38e97e1083278",
+          "url": "applications/oneclip/0.12.2/oneclip-0.12.2-patch.onecloud",
+          "size": 17742247,
+          "sha256": "dca4175093b730417acd3aa85246837c5e02489d5164d03554c649c6bc4b9977",
           "runtimeHash": "883f08309bf436fb442d1903452a69c03747ed77c5f502e88667d9aa1b706556"
         },
         "full": {
@@ -39,16 +40,18 @@
     {
       "id": "hub",
       "name": "OneCloud",
-      "version": "1.8.3",
-      "date": "2026-12-14T16:38:10.823Z",
+      "version": "1.8.4",
+      "date": "2026-12-16T12:44:05.937Z",
       "notes": [
-        "Correction : les boutons réduire, agrandir et fermer de la fenêtre répondent de nouveau au clic."
+        "Correction : si le disque est plein pendant un téléchargement, OneCloud le dit clairement au lieu de se fermer d’un coup.",
+        "Correction : « Rechercher des mises à jour » installe bien les nouveautés même quand une vérification automatique était déjà en cours.",
+        "OneCloud ne plante plus si son fichier de suivi des installations est abîmé."
       ],
       "packages": {
         "hub": {
-          "url": "applications/onecloud/1.8.3/hub-1.8.3.onecloud",
-          "size": 583247,
-          "sha256": "414ec05712620e7e87303639e05a5baac7ad790f14624b7cff3432c830241439"
+          "url": "applications/onecloud/1.8.4/hub-1.8.4.onecloud",
+          "size": 582832,
+          "sha256": "41182193edd95e0f28c6a1a68cdb5b610338710c5f7c2d0e3d5ac7cb1af7efd6"
         }
       }
     },
@@ -56,16 +59,18 @@
       "id": "onefile",
       "name": "OneFile",
       "tagline": "Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local.",
-      "version": "1.6.3",
-      "date": "2026-12-14T16:38:10.823Z",
+      "version": "1.6.4",
+      "date": "2026-12-16T12:42:43.831Z",
       "notes": [
-        "Correction : les boutons réduire, agrandir et fermer de la fenêtre répondent de nouveau au clic."
+        "Correction : les noms de fichiers réservés par Windows (par exemple « aux.v2 » ou « nul.txt ») sont maintenant corrigés avant l’enregistrement.",
+        "Correction : un nom très long ne peut plus se terminer par un point, que Windows refuse.",
+        "Un problème inattendu sur un fichier ne bloque plus tout le lot : les autres fichiers continuent d’être convertis."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onefile/1.6.3/onefile-1.6.3-patch.onecloud",
-          "size": 32271399,
-          "sha256": "8d572ac61c4028774296eead9f2abf12dd22d34cf5d50e306a481590ae941b55",
+          "url": "applications/onefile/1.6.4/onefile-1.6.4-patch.onecloud",
+          "size": 32271632,
+          "sha256": "76dfc47b6d84ea9d3fb43f45cac2f19679ec80ac77fc28ac2741e9cd69eed112",
           "runtimeHash": "c47e9f4b21a4ce65c901ed1bafbce9da7db6bdfdb6911ca1798be53e358470ec"
         },
         "full": {
@@ -94,16 +99,17 @@
       "id": "onemirror",
       "name": "OneMirror",
       "tagline": "L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS.",
-      "version": "1.5.3",
-      "date": "2026-12-14T16:38:10.823Z",
+      "version": "1.5.4",
+      "date": "2026-12-16T12:42:43.831Z",
       "notes": [
-        "Correction : les boutons réduire, agrandir et fermer de la fenêtre répondent de nouveau au clic."
+        "Correction : OneMirror se ferme toujours complètement, même si l’arrêt de l’affichage rencontre un problème (plus de programme resté caché en arrière-plan).",
+        "Correction : la détection des téléphones ne s’arrête plus pour de bon après une erreur d’adb : elle réessaie toute seule."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onemirror/1.5.3/onemirror-1.5.3-patch.onecloud",
-          "size": 824224,
-          "sha256": "f06f553c64af7434ed7b8f987a19947045c37fc92387750207438cf2b60ec968",
+          "url": "applications/onemirror/1.5.4/onemirror-1.5.4-patch.onecloud",
+          "size": 824375,
+          "sha256": "68835db1143c6cec9ecc3c5d51ad511a78c494cae6fafa90ab61dc3d9af04057",
           "runtimeHash": "9bc2d5f841d84084df8a2608a56c89ea67562a3715fe2580f96c114da2c76e57"
         },
         "full": {
@@ -162,16 +168,17 @@
       "id": "onecleaner",
       "name": "OneCleaner",
       "tagline": "Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble).",
-      "version": "1.1.3",
-      "date": "2026-12-14T16:38:10.823Z",
+      "version": "1.1.4",
+      "date": "2026-12-16T12:42:43.831Z",
       "notes": [
-        "Correction : les boutons réduire, agrandir et fermer de la fenêtre répondent de nouveau au clic."
+        "Sécurité : un disque entier, le dossier « Utilisateurs » et le dossier d’un profil Windows ne peuvent plus être mis à la corbeille d’un coup (leurs sous-dossiers, comme Téléchargements, restent libres).",
+        "Correction : si on relance une analyse pendant qu’une autre tourne, les résultats de l’ancienne ne se mélangent plus à ceux de la nouvelle."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onecleaner/1.1.3/onecleaner-1.1.3-patch.onecloud",
-          "size": 4466477,
-          "sha256": "f23f6d7d3d5e055a3682bbe82502b5b21d85a62a3e7758d62923e26d4428dd5b",
+          "url": "applications/onecleaner/1.1.4/onecleaner-1.1.4-patch.onecloud",
+          "size": 4466781,
+          "sha256": "4f26f82bbfcf2c04e417926d4ec81be469b250c53deb4382a5b0416a0e033449",
           "runtimeHash": "209f155f4c36548923e6bb12be7aa8434fe7ab66ca2fe6d640bc2b54d79cce4a"
         },
         "full": {
@@ -193,5 +200,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T16:38:10.823Z"
+  "updatedAt": "2026-12-16T12:44:05.937Z"
 }
