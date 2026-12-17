@@ -16,23 +16,22 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 
 | Logiciel | À quoi il sert | Version | Mise à jour |
 |---|---|---|---|
-| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.14.0 | 17/12/2026 |
-| **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.8.0 | 17/12/2026 |
+| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.15.0 | 17/12/2026 |
+| **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.9.0 | 17/12/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.6.0 | 17/12/2026 |
 | **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.4 | 16/12/2026 |
 | **OneCloud** | Installe et met à jour les logiciels One. | 1.8.5 | 16/12/2026 |
 
 ## Nouveautés
 
-### OneClip 0.14.0
+### OneClip 0.15.0
 
-- Nouveau : « Chapitres YouTube » (Montage › Organisation) : tes marqueurs deviennent la liste « 0:00 Introduction, 1:35 … » copiée, prête à coller dans la description de ta vidéo. Un message prévient s’il manque des chapitres (YouTube en veut au moins 3, espacés de 10 secondes).
+- Nouveau : « Marqueurs sur le rythme » (Montage › Organisation) : sélectionne une musique, et un repère est posé à chaque coup, pour couper en rythme. Ctrl Z retire tous les marqueurs d’un coup.
 
-### OneFile 1.8.0
+### OneFile 1.9.0
 
-- Nouveau : assembler plusieurs vidéos bout à bout en une seule, même si elles n’ont pas la même taille ni le même son.
-- Nouveau : extraire des images d’une vidéo (une image toutes les 0,5 s, 1 s, 5 s ou 10 s).
-- Nouveau : filigrane sur les images et les vidéos : ton texte ou ton logo, à l’endroit, à la taille et à l’opacité que tu veux.
+- Nouveau : « Lire le texte » sur une image (capture d’écran, photo de document) : le texte est enregistré dans un fichier .txt, en français et en anglais, sans rien envoyer sur Internet.
+- Nouveau : les photos RAW (CR2, NEF, ARW, DNG…) s’ouvrent et se convertissent en JPG, PNG, WebP… à partir de l’aperçu que l’appareil y range.
 
 ### OneMirror 1.6.0
 

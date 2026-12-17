@@ -5,16 +5,16 @@
       "id": "cadreur",
       "name": "OneClip",
       "tagline": "Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export.",
-      "version": "0.14.0",
-      "date": "2026-12-17T11:06:53.763Z",
+      "version": "0.15.0",
+      "date": "2026-12-17T11:13:06.891Z",
       "notes": [
-        "Nouveau : « Chapitres YouTube » (Montage › Organisation) : tes marqueurs deviennent la liste « 0:00 Introduction, 1:35 … » copiée, prête à coller dans la description de ta vidéo. Un message prévient s’il manque des chapitres (YouTube en veut au moins 3, espacés de 10 secondes)."
+        "Nouveau : « Marqueurs sur le rythme » (Montage › Organisation) : sélectionne une musique, et un repère est posé à chaque coup, pour couper en rythme. Ctrl Z retire tous les marqueurs d’un coup."
       ],
       "packages": {
         "patch": {
-          "url": "applications/oneclip/0.14.0/oneclip-0.14.0-patch.onecloud",
-          "size": 17747294,
-          "sha256": "d8d1af7b745176648da3bab5393a9e626862261e760485a4036c65eadaa90758",
+          "url": "applications/oneclip/0.15.0/oneclip-0.15.0-patch.onecloud",
+          "size": 17745796,
+          "sha256": "9a352126d7214e55db311e7797f3bc3dc4020c5c8ad42c1a6dc6d21eba04cec2",
           "runtimeHash": "883f08309bf436fb442d1903452a69c03747ed77c5f502e88667d9aa1b706556"
         },
         "full": {
@@ -55,18 +55,17 @@
       "id": "onefile",
       "name": "OneFile",
       "tagline": "Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local.",
-      "version": "1.8.0",
-      "date": "2026-12-17T11:06:53.763Z",
+      "version": "1.9.0",
+      "date": "2026-12-17T11:13:06.891Z",
       "notes": [
-        "Nouveau : assembler plusieurs vidéos bout à bout en une seule, même si elles n’ont pas la même taille ni le même son.",
-        "Nouveau : extraire des images d’une vidéo (une image toutes les 0,5 s, 1 s, 5 s ou 10 s).",
-        "Nouveau : filigrane sur les images et les vidéos : ton texte ou ton logo, à l’endroit, à la taille et à l’opacité que tu veux."
+        "Nouveau : « Lire le texte » sur une image (capture d’écran, photo de document) : le texte est enregistré dans un fichier .txt, en français et en anglais, sans rien envoyer sur Internet.",
+        "Nouveau : les photos RAW (CR2, NEF, ARW, DNG…) s’ouvrent et se convertissent en JPG, PNG, WebP… à partir de l’aperçu que l’appareil y range."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onefile/1.8.0/onefile-1.8.0-patch.onecloud",
-          "size": 32569173,
-          "sha256": "94525bad2d370d2a1c58497e11ad72cd71c819d61bb3385b3179776a91fe8bc3",
+          "url": "applications/onefile/1.9.0/onefile-1.9.0-patch.onecloud",
+          "size": 32574167,
+          "sha256": "005520ac24a886cc0ac1461364392f2aa394b156c7deb4d1556e9ac77065ff27",
           "runtimeHash": "c47e9f4b21a4ce65c901ed1bafbce9da7db6bdfdb6911ca1798be53e358470ec"
         },
         "full": {
@@ -161,5 +160,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T11:06:53.763Z"
+  "updatedAt": "2026-12-17T11:13:06.891Z"
 }
