@@ -16,30 +16,27 @@ Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans On
 
 | Logiciel | À quoi il sert | Version | Mise à jour |
 |---|---|---|---|
-| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.13.0 | 16/12/2026 |
-| **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.7.0 | 16/12/2026 |
-| **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.5.4 | 16/12/2026 |
+| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.14.0 | 17/12/2026 |
+| **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.8.0 | 17/12/2026 |
+| **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.6.0 | 17/12/2026 |
 | **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.4 | 16/12/2026 |
 | **OneCloud** | Installe et met à jour les logiciels One. | 1.8.5 | 16/12/2026 |
 
 ## Nouveautés
 
-### OneClip 0.13.0
+### OneClip 0.14.0
 
-- Nouveau : « Supprimer les silences » (Audio > Nettoyer la voix) : le montage coupe tout seul les blancs de la voix, avec réglage du seuil, de la durée minimale et de la marge. Un seul « Annuler » remet tout.
-- Les plans avec une vitesse changée, une marche arrière ou un arrêt sur image ne sont pas coupés : le message l’indique.
+- Nouveau : « Chapitres YouTube » (Montage › Organisation) : tes marqueurs deviennent la liste « 0:00 Introduction, 1:35 … » copiée, prête à coller dans la description de ta vidéo. Un message prévient s’il manque des chapitres (YouTube en veut au moins 3, espacés de 10 secondes).
 
-### OneFile 1.7.0
+### OneFile 1.8.0
 
-- Nouveau : découper une vidéo en parties de 10 Mo, 25 Mo… (par exemple pour Discord), sans perdre en qualité.
-- Nouveau : extraire toutes les images d’un PDF en une fois.
-- Nouveau : recadrer une image en 1:1, 9:16, 16:9, 4:5, 3:2 ou 2:3, en gardant le centre, le haut ou la zone la plus intéressante.
-- Nouveau : « Nettoyer la voix » sur un son — moins de bruit de fond et un volume plus agréable.
+- Nouveau : assembler plusieurs vidéos bout à bout en une seule, même si elles n’ont pas la même taille ni le même son.
+- Nouveau : extraire des images d’une vidéo (une image toutes les 0,5 s, 1 s, 5 s ou 10 s).
+- Nouveau : filigrane sur les images et les vidéos : ton texte ou ton logo, à l’endroit, à la taille et à l’opacité que tu veux.
 
-### OneMirror 1.5.4
+### OneMirror 1.6.0
 
-- Correction : OneMirror se ferme toujours complètement, même si l’arrêt de l’affichage rencontre un problème (plus de programme resté caché en arrière-plan).
-- Correction : la détection des téléphones ne s’arrête plus pour de bon après une erreur d’adb : elle réessaie toute seule.
+- Nouveau : un bouton « Envoyer » pour envoyer des fichiers du PC vers le téléphone. Ils arrivent dans Téléchargements › OneMirror.
 
 ### OneCleaner 1.1.4
 

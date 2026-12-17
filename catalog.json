@@ -5,17 +5,16 @@
       "id": "cadreur",
       "name": "OneClip",
       "tagline": "Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export.",
-      "version": "0.13.0",
-      "date": "2026-12-16T15:08:57.074Z",
+      "version": "0.14.0",
+      "date": "2026-12-17T11:06:53.763Z",
       "notes": [
-        "Nouveau : « Supprimer les silences » (Audio > Nettoyer la voix) : le montage coupe tout seul les blancs de la voix, avec réglage du seuil, de la durée minimale et de la marge. Un seul « Annuler » remet tout.",
-        "Les plans avec une vitesse changée, une marche arrière ou un arrêt sur image ne sont pas coupés : le message l’indique."
+        "Nouveau : « Chapitres YouTube » (Montage › Organisation) : tes marqueurs deviennent la liste « 0:00 Introduction, 1:35 … » copiée, prête à coller dans la description de ta vidéo. Un message prévient s’il manque des chapitres (YouTube en veut au moins 3, espacés de 10 secondes)."
       ],
       "packages": {
         "patch": {
-          "url": "applications/oneclip/0.13.0/oneclip-0.13.0-patch.onecloud",
-          "size": 17745923,
-          "sha256": "7b8a34d9b94c20ceef879545127b15bda105471f8a132bb8442b4c7cd0d3c809",
+          "url": "applications/oneclip/0.14.0/oneclip-0.14.0-patch.onecloud",
+          "size": 17747294,
+          "sha256": "d8d1af7b745176648da3bab5393a9e626862261e760485a4036c65eadaa90758",
           "runtimeHash": "883f08309bf436fb442d1903452a69c03747ed77c5f502e88667d9aa1b706556"
         },
         "full": {
@@ -56,19 +55,18 @@
       "id": "onefile",
       "name": "OneFile",
       "tagline": "Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local.",
-      "version": "1.7.0",
-      "date": "2026-12-16T15:08:57.074Z",
+      "version": "1.8.0",
+      "date": "2026-12-17T11:06:53.763Z",
       "notes": [
-        "Nouveau : découper une vidéo en parties de 10 Mo, 25 Mo… (par exemple pour Discord), sans perdre en qualité.",
-        "Nouveau : extraire toutes les images d’un PDF en une fois.",
-        "Nouveau : recadrer une image en 1:1, 9:16, 16:9, 4:5, 3:2 ou 2:3, en gardant le centre, le haut ou la zone la plus intéressante.",
-        "Nouveau : « Nettoyer la voix » sur un son — moins de bruit de fond et un volume plus agréable."
+        "Nouveau : assembler plusieurs vidéos bout à bout en une seule, même si elles n’ont pas la même taille ni le même son.",
+        "Nouveau : extraire des images d’une vidéo (une image toutes les 0,5 s, 1 s, 5 s ou 10 s).",
+        "Nouveau : filigrane sur les images et les vidéos : ton texte ou ton logo, à l’endroit, à la taille et à l’opacité que tu veux."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onefile/1.7.0/onefile-1.7.0-patch.onecloud",
-          "size": 32567236,
-          "sha256": "598cb23b1b5a8cc602c39d5405238363d53539ef0f8f5da77d6ebdc60be75a60",
+          "url": "applications/onefile/1.8.0/onefile-1.8.0-patch.onecloud",
+          "size": 32569173,
+          "sha256": "94525bad2d370d2a1c58497e11ad72cd71c819d61bb3385b3179776a91fe8bc3",
           "runtimeHash": "c47e9f4b21a4ce65c901ed1bafbce9da7db6bdfdb6911ca1798be53e358470ec"
         },
         "full": {
@@ -97,17 +95,16 @@
       "id": "onemirror",
       "name": "OneMirror",
       "tagline": "L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS.",
-      "version": "1.5.4",
-      "date": "2026-12-16T12:42:43.831Z",
+      "version": "1.6.0",
+      "date": "2026-12-17T11:06:53.763Z",
       "notes": [
-        "Correction : OneMirror se ferme toujours complètement, même si l’arrêt de l’affichage rencontre un problème (plus de programme resté caché en arrière-plan).",
-        "Correction : la détection des téléphones ne s’arrête plus pour de bon après une erreur d’adb : elle réessaie toute seule."
+        "Nouveau : un bouton « Envoyer » pour envoyer des fichiers du PC vers le téléphone. Ils arrivent dans Téléchargements › OneMirror."
       ],
       "packages": {
         "patch": {
-          "url": "applications/onemirror/1.5.4/onemirror-1.5.4-patch.onecloud",
-          "size": 824375,
-          "sha256": "68835db1143c6cec9ecc3c5d51ad511a78c494cae6fafa90ab61dc3d9af04057",
+          "url": "applications/onemirror/1.6.0/onemirror-1.6.0-patch.onecloud",
+          "size": 825974,
+          "sha256": "f704e87a9cd75b963028318600fba51ae25b8d2dd27ed0bcf424f0f52106daf0",
           "runtimeHash": "9bc2d5f841d84084df8a2608a56c89ea67562a3715fe2580f96c114da2c76e57"
         },
         "full": {
@@ -164,5 +161,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T15:08:57.074Z"
+  "updatedAt": "2026-12-17T11:06:53.763Z"
 }
