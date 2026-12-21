@@ -1,16 +1,18 @@
 # OneCloud
 
-**Un seul programme à installer : OneCloud.** Il installe OneClip, OneFile, OneMirror et OneCleaner, les ouvre, et les tient à jour tout seul.
+# ⬇️ [**TÉLÉCHARGER ONECLOUD**](https://raw.githubusercontent.com/Chebakia21/OneCloud/main/installer/OneCloud-Setup.exe)
 
-## ⬇️ [Télécharger OneCloud](https://raw.githubusercontent.com/Chebakia21/OneCloud/main/installer/OneCloud-Setup.exe)
+*Pour Windows 10 et 11 · gratuit · environ 97 Mo*
 
-Pour Windows 10 et 11 (64 bits).
+**OneCloud est le seul programme à installer.** Il installe OneClip, OneFile, OneMirror et OneCleaner en un clic, les ouvre, et les tient à jour tout seul.
 
-1. Clique sur le lien ci-dessus : le fichier **OneCloud-Setup.exe** se télécharge.
-2. Ouvre-le. Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même** (OneCloud n'est pas signé par un éditeur connu, c'est normal).
-3. OneCloud s'ouvre tout seul. Clique sur **Installer** à côté du logiciel que tu veux.
+## En 3 clics
 
-Ensuite, plus rien à faire : chaque nouvelle version arrive toute seule dans OneCloud.
+1. **Clique sur le gros bouton « TÉLÉCHARGER ONECLOUD »** ci-dessus : le fichier `OneCloud-Setup.exe` arrive dans tes Téléchargements.
+2. **Ouvre-le.** Si Windows affiche « Windows a protégé votre ordinateur », clique sur *Informations complémentaires*, puis sur *Exécuter quand même* (c'est normal : OneCloud n'est pas signé par un éditeur connu).
+3. **Clique sur « Installer »** à côté du logiciel que tu veux.
+
+C'est tout : ensuite chaque nouvelle version arrive toute seule.
 
 ## Ce que contient OneCloud
 
