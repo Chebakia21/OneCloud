@@ -5,18 +5,22 @@
       "id": "cadreur",
       "name": "OneClip",
       "tagline": "Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export.",
-      "version": "0.16.1",
-      "date": "2026-12-22T11:44:09.451Z",
+      "version": "0.17.0",
+      "date": "2026-12-22T15:34:28.578Z",
       "notes": [
-        "Les outils du Montage sont maintenant dans une barre verticale à gauche de la timeline, comme dans Premiere Pro : Sélection, Lame, Décaler, Vitesse, Main, Zoom et Texte. Raccord, Contenu et Glisser sont sous les trois points.",
-        "Passe la souris sur un outil : son nom, ce qu’il fait et sa touche s’affichent. Les touches n’ont pas changé.",
-        "Correction : les menus étaient transparents et se mélangeaient avec ce qu’il y avait derrière. Ils sont maintenant bien lisibles."
+        "Sous-titres refaits, dans Clips et dans le Montage, avec deux modes. Automatique : tu choisis un style, OneClip règle la place, la taille, le rythme et les mots forts. Personnalisé : tout se règle, de la police jusqu’à chaque mot.",
+        "Attrape le texte directement dans l’image et glisse-le où tu veux, sous-titres et titres. Il s’aimante au centre.",
+        "Clique un mot pour le corriger, changer sa couleur ou sa taille, le mettre en avant ou le cacher. « Corriger partout et retenir ce mot » : OneClip l’écrira bien dans toutes tes prochaines vidéos (pseudos, noms de jeux).",
+        "Nouveaux réglages : ta propre police, l’inclinaison, la largeur, l’espace entre les lignes et la vitesse des animations.",
+        "L’écoute de la voix peut être Rapide ou Précise, au choix, partout où tu sous-titres.",
+        "Le bouton « Monter » d’un clip emporte maintenant ses sous-titres dans le Montage.",
+        "Corrections : les sous-titres restent calés quand tu changes la vitesse d’un plan, corriger un mot ne décale plus les autres, et les phrases sont coupées aux bons endroits."
       ],
       "packages": {
         "patch": {
-          "url": "applications/oneclip/0.16.1/oneclip-0.16.1-patch.onecloud",
-          "size": 17788323,
-          "sha256": "f26ea63d5527b6c5b19d3d01a516ef99a540a20587738a50ac1305d049efd494",
+          "url": "applications/oneclip/0.17.0/oneclip-0.17.0-patch.onecloud",
+          "size": 17801446,
+          "sha256": "2cb05ba7f92217ca9b46a050b4e8054b9ed266ab5aa685c837e5332c8c15ac69",
           "runtimeHash": "883f08309bf436fb442d1903452a69c03747ed77c5f502e88667d9aa1b706556"
         },
         "full": {
@@ -164,5 +168,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T12:27:51.175Z"
+  "updatedAt": "2026-12-22T15:34:28.578Z"
 }

@@ -18,7 +18,7 @@ C'est tout : ensuite chaque nouvelle version arrive toute seule.
 
 | Logiciel | À quoi il sert | Version | Mise à jour |
 |---|---|---|---|
-| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.16.1 | 22/12/2026 |
+| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.17.0 | 22/12/2026 |
 | **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.9.0 | 17/12/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.6.0 | 17/12/2026 |
 | **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.4 | 16/12/2026 |
@@ -26,11 +26,15 @@ C'est tout : ensuite chaque nouvelle version arrive toute seule.
 
 ## Nouveautés
 
-### OneClip 0.16.1
+### OneClip 0.17.0
 
-- Les outils du Montage sont maintenant dans une barre verticale à gauche de la timeline, comme dans Premiere Pro : Sélection, Lame, Décaler, Vitesse, Main, Zoom et Texte. Raccord, Contenu et Glisser sont sous les trois points.
-- Passe la souris sur un outil : son nom, ce qu’il fait et sa touche s’affichent. Les touches n’ont pas changé.
-- Correction : les menus étaient transparents et se mélangeaient avec ce qu’il y avait derrière. Ils sont maintenant bien lisibles.
+- Sous-titres refaits, dans Clips et dans le Montage, avec deux modes. Automatique : tu choisis un style, OneClip règle la place, la taille, le rythme et les mots forts. Personnalisé : tout se règle, de la police jusqu’à chaque mot.
+- Attrape le texte directement dans l’image et glisse-le où tu veux, sous-titres et titres. Il s’aimante au centre.
+- Clique un mot pour le corriger, changer sa couleur ou sa taille, le mettre en avant ou le cacher. « Corriger partout et retenir ce mot » : OneClip l’écrira bien dans toutes tes prochaines vidéos (pseudos, noms de jeux).
+- Nouveaux réglages : ta propre police, l’inclinaison, la largeur, l’espace entre les lignes et la vitesse des animations.
+- L’écoute de la voix peut être Rapide ou Précise, au choix, partout où tu sous-titres.
+- Le bouton « Monter » d’un clip emporte maintenant ses sous-titres dans le Montage.
+- Corrections : les sous-titres restent calés quand tu changes la vitesse d’un plan, corriger un mot ne décale plus les autres, et les phrases sont coupées aux bons endroits.
 
 ### OneFile 1.9.0
 
