@@ -18,7 +18,7 @@ C'est tout : ensuite chaque nouvelle version arrive toute seule.
 
 | Logiciel | À quoi il sert | Version | Mise à jour |
 |---|---|---|---|
-| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.15.0 | 17/12/2026 |
+| **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.16.0 | 22/12/2026 |
 | **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.9.0 | 17/12/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.6.0 | 17/12/2026 |
 | **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.4 | 16/12/2026 |
@@ -26,9 +26,15 @@ C'est tout : ensuite chaque nouvelle version arrive toute seule.
 
 ## Nouveautés
 
-### OneClip 0.15.0
+### OneClip 0.16.0
 
-- Nouveau : « Marqueurs sur le rythme » (Montage › Organisation) : sélectionne une musique, et un repère est posé à chaque coup, pour couper en rythme. Ctrl Z retire tous les marqueurs d’un coup.
+- Clips s’ouvre tout seul : Accueil, Clips et Montage sont trois pages séparées, plus besoin de créer un montage pour faire des clips.
+- Nouveau Clips automatique : tu donnes une vidéo ou un lien Twitch, tu choisis combien de clips et quelle durée, et OneClip repère les moments, coupe au bon endroit, cadre, ajoute les sous-titres et trouve un titre.
+- Plusieurs vidéos à la suite : dépose-les d’un coup, les clips s’enregistrent tout seuls dans le dossier que tu choisis.
+- Clips prêts : lis-les directement, mets une étoile à tes préférés, change le style des sous-titres de tous les clips d’un coup, retouche le début et la fin à la souris.
+- Nouveau dans le Montage : l’onglet Animations, avec 16 modèles prêts à l’emploi (titre choc, abonne-toi, compteur, objectif, top 3, graphique, versus, intro…).
+- Animations par IA : décris ce que tu veux, Gemini (gratuit) la dessine, ou ton Claude par copier-coller. Ensuite tu changes ses textes, ses couleurs, sa taille et sa durée.
+- Menu du Montage refait : 9 onglets au lieu de 14, uniquement des outils qui marchent, des noms simples et des fenêtres mieux placées.
 
 ### OneFile 1.9.0
 

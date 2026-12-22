@@ -5,16 +5,22 @@
       "id": "cadreur",
       "name": "OneClip",
       "tagline": "Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export.",
-      "version": "0.15.0",
-      "date": "2026-12-17T11:13:06.891Z",
+      "version": "0.16.0",
+      "date": "2026-12-22T10:51:39.812Z",
       "notes": [
-        "Nouveau : « Marqueurs sur le rythme » (Montage › Organisation) : sélectionne une musique, et un repère est posé à chaque coup, pour couper en rythme. Ctrl Z retire tous les marqueurs d’un coup."
+        "Clips s’ouvre tout seul : Accueil, Clips et Montage sont trois pages séparées, plus besoin de créer un montage pour faire des clips.",
+        "Nouveau Clips automatique : tu donnes une vidéo ou un lien Twitch, tu choisis combien de clips et quelle durée, et OneClip repère les moments, coupe au bon endroit, cadre, ajoute les sous-titres et trouve un titre.",
+        "Plusieurs vidéos à la suite : dépose-les d’un coup, les clips s’enregistrent tout seuls dans le dossier que tu choisis.",
+        "Clips prêts : lis-les directement, mets une étoile à tes préférés, change le style des sous-titres de tous les clips d’un coup, retouche le début et la fin à la souris.",
+        "Nouveau dans le Montage : l’onglet Animations, avec 16 modèles prêts à l’emploi (titre choc, abonne-toi, compteur, objectif, top 3, graphique, versus, intro…).",
+        "Animations par IA : décris ce que tu veux, Gemini (gratuit) la dessine, ou ton Claude par copier-coller. Ensuite tu changes ses textes, ses couleurs, sa taille et sa durée.",
+        "Menu du Montage refait : 9 onglets au lieu de 14, uniquement des outils qui marchent, des noms simples et des fenêtres mieux placées."
       ],
       "packages": {
         "patch": {
-          "url": "applications/oneclip/0.15.0/oneclip-0.15.0-patch.onecloud",
-          "size": 17745796,
-          "sha256": "9a352126d7214e55db311e7797f3bc3dc4020c5c8ad42c1a6dc6d21eba04cec2",
+          "url": "applications/oneclip/0.16.0/oneclip-0.16.0-patch.onecloud",
+          "size": 17788848,
+          "sha256": "0e8895d379542edb029ae6fb4bb6486ef70a935b164ba6c2a0a8e9d788429ca4",
           "runtimeHash": "883f08309bf436fb442d1903452a69c03747ed77c5f502e88667d9aa1b706556"
         },
         "full": {
@@ -160,5 +166,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T11:13:06.891Z"
+  "updatedAt": "2026-12-22T10:51:39.812Z"
 }
