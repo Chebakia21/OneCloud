@@ -40,16 +40,18 @@
     {
       "id": "hub",
       "name": "OneCloud",
-      "version": "1.8.5",
-      "date": "2026-12-16T13:13:17.459Z",
+      "version": "1.8.6",
+      "date": "2026-12-22T12:27:51.175Z",
       "notes": [
-        "OneStream n'est plus proposé dans OneCloud : le logiciel disparaît de la liste et du cloud (s'il est déjà installé sur ton PC, il reste là, il ne reçoit simplement plus de mises à jour)."
+        "OneCloud se met à jour tout seul dès l'ouverture : la nouvelle version s'affiche tout de suite, sans cliquer sur « Redémarrer ».",
+        "Installer OneCloud sur un nouveau PC donne directement la dernière version, avec la nouvelle interface.",
+        "Correction : ouvrir OneCloud une deuxième fois pendant une mise à jour pouvait la faire ignorer au démarrage suivant."
       ],
       "packages": {
         "hub": {
-          "url": "applications/onecloud/1.8.5/hub-1.8.5.onecloud",
-          "size": 577815,
-          "sha256": "76c1eb27b20bcbf34ab533fd3e455c0a97248c4cc9239323977aaec46274b53d"
+          "url": "applications/onecloud/1.8.6/hub-1.8.6.onecloud",
+          "size": 578645,
+          "sha256": "1772b4547f2a7b90637a5c1134a3d60a7e8fdec38a99623f8d4df4c92bb990cc"
         }
       }
     },
@@ -162,5 +164,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T11:44:09.451Z"
+  "updatedAt": "2026-12-22T12:27:51.175Z"
 }

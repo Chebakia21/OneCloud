@@ -22,7 +22,7 @@ C'est tout : ensuite chaque nouvelle version arrive toute seule.
 | **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.9.0 | 17/12/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.6.0 | 17/12/2026 |
 | **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.4 | 16/12/2026 |
-| **OneCloud** | Installe et met à jour les logiciels One. | 1.8.5 | 16/12/2026 |
+| **OneCloud** | Installe et met à jour les logiciels One. | 1.8.6 | 22/12/2026 |
 
 ## Nouveautés
 
@@ -46,9 +46,11 @@ C'est tout : ensuite chaque nouvelle version arrive toute seule.
 - Sécurité : un disque entier, le dossier « Utilisateurs » et le dossier d’un profil Windows ne peuvent plus être mis à la corbeille d’un coup (leurs sous-dossiers, comme Téléchargements, restent libres).
 - Correction : si on relance une analyse pendant qu’une autre tourne, les résultats de l’ancienne ne se mélangent plus à ceux de la nouvelle.
 
-### OneCloud 1.8.5
+### OneCloud 1.8.6
 
-- OneStream n'est plus proposé dans OneCloud : le logiciel disparaît de la liste et du cloud (s'il est déjà installé sur ton PC, il reste là, il ne reçoit simplement plus de mises à jour).
+- OneCloud se met à jour tout seul dès l'ouverture : la nouvelle version s'affiche tout de suite, sans cliquer sur « Redémarrer ».
+- Installer OneCloud sur un nouveau PC donne directement la dernière version, avec la nouvelle interface.
+- Correction : ouvrir OneCloud une deuxième fois pendant une mise à jour pouvait la faire ignorer au démarrage suivant.
 
 ## Comment ce dépôt est rangé
 
