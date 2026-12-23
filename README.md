@@ -21,7 +21,7 @@ C'est tout : ensuite chaque nouvelle version arrive toute seule.
 | **OneClip** | Montage vidéo et clips : timeline multipiste, moments forts, cadrage, sous-titres, export. | 0.17.0 | 22/12/2026 |
 | **OneFile** | Convertisseur de fichiers : images, vidéos, sons, PDF et archives, par lots, 100 % en local. | 1.9.0 | 17/12/2026 |
 | **OneMirror** | L’écran de ton téléphone Android sur le PC, en USB ou en Wi-Fi, avec le son : prêt pour OBS. | 1.6.0 | 17/12/2026 |
-| **OneCleaner** | Où part la place sur ton PC, et les fichiers en double à ranger sans rien perdre (corbeille de Windows ; téléphone Android par câble). | 1.1.4 | 16/12/2026 |
+| **OneCleaner** | Où part la place, les fichiers en double, et la récupération des fichiers supprimés (PC, carte SD, téléphone Android par câble). | 1.3.0 | 23/12/2026 |
 | **OneCloud** | Installe et met à jour les logiciels One. | 1.8.6 | 22/12/2026 |
 
 ## Nouveautés
@@ -45,10 +45,14 @@ C'est tout : ensuite chaque nouvelle version arrive toute seule.
 
 - Nouveau : un bouton « Envoyer » pour envoyer des fichiers du PC vers le téléphone. Ils arrivent dans Téléchargements › OneMirror.
 
-### OneCleaner 1.1.4
+### OneCleaner 1.3.0
 
-- Sécurité : un disque entier, le dossier « Utilisateurs » et le dossier d’un profil Windows ne peuvent plus être mis à la corbeille d’un coup (leurs sous-dossiers, comme Téléchargements, restent libres).
-- Correction : si on relance une analyse pendant qu’une autre tourne, les résultats de l’ancienne ne se mélangent plus à ceux de la nouvelle.
+- Nouvelle page « Récupérer » : retrouve les photos, vidéos, sons, documents et archives supprimés, gratuitement.
+- Téléphone par câble, sans rootage : corbeilles de la Galerie et d’Android, copies cachées de WhatsApp et images gardées par les applis.
+- Carte SD, clé USB et disque dur : fichiers effacés pour de bon, et même après un formatage avec la recherche complète.
+- Corbeille de Windows : tout ce qu’elle contient, avec le vrai nom et la date de suppression.
+- Filtre par type, taille en Mo, dates, état et endroit, et tri par date, taille ou nom dans les deux sens.
+- Correction : les doublons du téléphone ne tiennent plus compte de sa corbeille, qui se vide seule après 30 jours.
 
 ### OneCloud 1.8.6
 
